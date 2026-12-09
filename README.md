@@ -17,7 +17,32 @@
 
 ---
 
-<p align="center"><img src="assets/about-focus.png" alt="About Me and Current Focus: building custom web applications and business systems; ERP, HRM, financial workflows and real estate solutions; AI-assisted engineering; PHP, MySQL, JavaScript, WordPress; developing scalable ERP applications and reliable automation." width="100%"></p>
+## About Me & Current Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>About Me</h3>
+      <ul>
+        <li>Building custom web applications and business systems</li>
+        <li>Working with ERP, HRM, financial and real estate solutions</li>
+        <li>Exploring AI-assisted engineering, automation, and cloud workflows</li>
+        <li>Working with PHP, MySQL, JavaScript, and WordPress</li>
+        <li>Focused on maintainable code, security, and performance</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Current Focus</h3>
+      <ul>
+        <li>Developing scalable ERP applications</li>
+        <li>Improving software architecture and database design</li>
+        <li>Exploring AI-powered coding workflows</li>
+        <li>Building reliable automation systems</li>
+        <li>Improving application security and performance</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## Technology Stack
 
@@ -38,23 +63,40 @@
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets">
   <img src="https://img.shields.io/badge/REST_APIs-2583F7?style=for-the-badge&logo=json&logoColor=white" alt="REST APIs">
+  <img src="https://img.shields.io/badge/AI_Agents-142B52?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Agents">
+  <img src="https://img.shields.io/badge/LLM-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="LLM">
+  <img src="https://img.shields.io/badge/SEO-34A853?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="SEO">
+  <img src="https://img.shields.io/badge/Digital_Marketing-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Digital Marketing">
 </p>
 
-<p align="center"><img src="assets/what-i-build.png" alt="What I Build: ERP and Business Systems, Web Applications, AI and Automation, Real Estate Solutions." width="100%"></p>
+## What I Build
 
-<p align="center"><img src="assets/featured-projects.png" alt="Featured Projects: Enterprise Business Management, Real Estate ERP and HRM, AI YouTube SEO Automation, Custom Web Development." width="100%"></p>
+<table>
+  <tr>
+    <td width="25%" valign="top"><h3>ERP &amp; Business Systems</h3>Custom enterprise applications, permission management, financial operations, and business workflows.</td>
+    <td width="25%" valign="top"><h3>Web Applications</h3>Dynamic websites, PHP/MySQL applications, APIs, and responsive interfaces.</td>
+    <td width="25%" valign="top"><h3>AI &amp; Automation</h3>AI-assisted development, workflow automation, and intelligent content optimization.</td>
+    <td width="25%" valign="top"><h3>Real Estate Solutions</h3>Property management, sales workflows, customer portals, and commission management systems.</td>
+  </tr>
+</table>
 
-<p align="center"><img src="assets/stats-header.png" alt="GitHub Statistics" width="100%"></p>
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><h3>Enterprise Business Management</h3>Role-based and custom permissions, sales and customer management, financial and payment workflows, receipts, and product-specific commissions.</td>
+    <td width="25%" valign="top"><h3>Real Estate ERP &amp; HRM</h3>Employee, attendance, and payroll management with a customer portal and business workflow management.</td>
+    <td width="25%" valign="top"><h3>AI YouTube SEO Automation</h3>YouTube video analysis, AI-generated metadata, Google Sheets integration, workflow automation, and manual review.</td>
+    <td width="25%" valign="top"><h3>Custom Web Development</h3>Business websites, WordPress projects, custom PHP applications, and database-driven web systems.</td>
+  </tr>
+</table>
+
+---
 
 <p align="center">
-  <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=rifatkobir-dev&show_icons=true&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&icon_color=8B5CF6&text_color=334155&border_color=D3E0F3&border_radius=14">
-  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifatkobir-dev&layout=compact&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
   <img height="165" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=default&hide_border=false&background=F6F9FE&ring=2583F7&fire=8B5CF6&currStreakLabel=2583F7&currStreakNum=0B1220&sideNums=0B1220&sideLabels=475569&dates=475569&stroke=D3E0F3&border=D3E0F3&border_radius=14">
 </p>
-
-<p align="center"><img src="assets/connect-header.png" alt="Connect With Me" width="100%"></p>
 
 <p align="center">
   <a href="https://rifatkobir.dev.cv/"><img src="https://img.shields.io/badge/Portfolio_Website-F6F9FE?style=for-the-badge&logo=googlechrome&logoColor=2583F7&labelColor=F6F9FE&color=F6F9FE&logoSize=auto" alt="Portfolio"></a>
