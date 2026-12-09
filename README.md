@@ -28,16 +28,16 @@
 <p align="center"><img src="assets/stats-header.png" alt="GitHub Statistics" width="100%"></p>
 
 <p align="center">
-  <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=rifatkobir-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=2583F7&icon_color=8B5CF6&border_radius=14">
-  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifatkobir-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=2583F7&border_radius=14">
-  <img height="165" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=tokyonight&hide_border=true&background=0B1220&ring=2583F7&fire=8B5CF6&border_radius=14">
+  <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=rifatkobir-dev&show_icons=true&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&icon_color=8B5CF6&text_color=334155&border_color=D3E0F3&border_radius=14">
+  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifatkobir-dev&layout=compact&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
+  <img height="165" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=default&hide_border=false&background=F6F9FE&ring=2583F7&fire=8B5CF6&currStreakLabel=2583F7&currStreakNum=0B1220&sideNums=0B1220&sideLabels=475569&dates=475569&stroke=D3E0F3&border=D3E0F3&border_radius=14">
 </p>
 
 <p align="center"><img src="assets/connect-header.png" alt="Connect With Me" width="100%"></p>
 
 <p align="center">
-  <a href="https://rifatkobir.dev.cv/"><img src="https://img.shields.io/badge/Portfolio_Website-0B1220?style=for-the-badge&logo=googlechrome&logoColor=2583F7&labelColor=0B1220&color=1d3157" alt="Portfolio"></a>
-  <a href="https://github.com/rifatkobir-dev"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220&color=1d3157" alt="GitHub"></a>
+  <a href="https://rifatkobir.dev.cv/"><img src="https://img.shields.io/badge/Portfolio_Website-F6F9FE?style=for-the-badge&logo=googlechrome&logoColor=2583F7&labelColor=F6F9FE&color=F6F9FE&logoSize=auto" alt="Portfolio"></a>
+  <a href="https://github.com/rifatkobir-dev"><img src="https://img.shields.io/badge/GitHub-F6F9FE?style=for-the-badge&logo=github&logoColor=181717&labelColor=F6F9FE&color=F6F9FE" alt="GitHub"></a>
 </p>
 
 <p align="center">
