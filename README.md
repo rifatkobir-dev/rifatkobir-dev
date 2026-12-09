@@ -103,8 +103,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>SAAFA ERP &nbsp;<img src="https://img.shields.io/badge/PRIVATE-142B52?style=flat-square" alt="Private"></h3>
-      Enterprise business management platform
+      <h3>Enterprise Business Management</h3>
+      Custom ERP platform
       <ul>
         <li>Advanced role-based and custom permissions</li>
         <li>Sales and customer management</li>
@@ -114,7 +114,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>UDDAN ERP &nbsp;<img src="https://img.shields.io/badge/PRIVATE-142B52?style=flat-square" alt="Private"></h3>
+      <h3>Real Estate ERP &amp; HRM</h3>
       Real estate ERP and HRM ecosystem
       <ul>
         <li>Employee management</li>
