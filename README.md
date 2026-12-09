@@ -95,7 +95,9 @@
 ---
 
 <p align="center">
+  <img height="165" alt="GitHub Stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rifatkobir-dev&show_icons=true&icon_color=8B5CF6&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
   <img height="165" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=default&hide_border=false&background=F6F9FE&ring=2583F7&fire=8B5CF6&currStreakLabel=2583F7&currStreakNum=0B1220&sideNums=0B1220&sideLabels=475569&dates=475569&stroke=D3E0F3&border=D3E0F3&border_radius=14">
+  <img height="165" alt="Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rifatkobir-dev&layout=compact&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
 </p>
 
 <p align="center">
