@@ -94,11 +94,13 @@
 
 ---
 
-<p align="center">
-  <img height="165" alt="GitHub Stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rifatkobir-dev&show_icons=true&icon_color=8B5CF6&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
-  <img height="165" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=default&hide_border=false&background=F6F9FE&ring=2583F7&fire=8B5CF6&currStreakLabel=2583F7&currStreakNum=0B1220&sideNums=0B1220&sideLabels=475569&dates=475569&stroke=D3E0F3&border=D3E0F3&border_radius=14">
-  <img height="165" alt="Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rifatkobir-dev&layout=compact&theme=default&hide_border=false&bg_color=F6F9FE&title_color=2583F7&text_color=334155&border_color=D3E0F3&border_radius=14">
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="20%"><b>Core Stack</b><br><br><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"><br><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"><br><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"><br><img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress"></td>
+    <td align="center" valign="middle"><img width="420" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rifatkobir-dev&theme=default&hide_border=false&background=F6F9FE&ring=2583F7&fire=8B5CF6&currStreakLabel=2583F7&currStreakNum=0B1220&sideNums=0B1220&sideLabels=475569&dates=475569&stroke=D3E0F3&border=D3E0F3&border_radius=14"></td>
+    <td align="center" valign="middle" width="20%"><b>Focus Areas</b><br><br><img src="https://img.shields.io/badge/ERP_Systems-142B52?style=flat-square&logo=databricks&logoColor=white" alt="ERP Systems"><br><img src="https://img.shields.io/badge/AI_Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="AI Automation"><br><img src="https://img.shields.io/badge/Web_Development-E34F26?style=flat-square&logo=html5&logoColor=white" alt="Web Development"><br><img src="https://img.shields.io/badge/SEO-34A853?style=flat-square&logo=googlesearchconsole&logoColor=white" alt="SEO"></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://rifatkobir.dev.cv/"><img src="https://img.shields.io/badge/Portfolio_Website-F6F9FE?style=for-the-badge&logo=googlechrome&logoColor=2583F7&labelColor=F6F9FE&color=F6F9FE&logoSize=auto" alt="Portfolio"></a>
